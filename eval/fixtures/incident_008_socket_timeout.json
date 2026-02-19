@@ -1,0 +1,12 @@
+{
+  "id": "incident_008",
+  "title": "Socket timeout downstream",
+  "text": "org.springframework.web.client.ResourceAccessException: I/O error on POST request\nCaused by: java.net.SocketTimeoutException: Read timed out\nALB target response time spikes observed\nservice=gateway-svc",
+  "expected_category": "network",
+  "expected_keywords": [
+    "SocketTimeout",
+    "ALB",
+    "timeout",
+    "downstream"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "incident_003",
+  "title": "DB deadlock",
+  "text": "ERROR TransactionRollbackException: Deadlock found when trying to get lock; try restarting transaction\nSQLState: 40001\nService=payment-svc",
+  "expected_category": "database",
+  "expected_keywords": [
+    "deadlock",
+    "lock",
+    "transaction"
+  ]
+}

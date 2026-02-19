@@ -1,0 +1,12 @@
+{
+  "id": "incident_004",
+  "title": "OutOfMemory heap",
+  "text": "java.lang.OutOfMemoryError: Java heap space\nat com.company.service.CacheService.put(CacheService.java:88)\nGC overhead limit exceeded\nContainer memory limit: 1024Mi",
+  "expected_category": "memory",
+  "expected_keywords": [
+    "OutOfMemory",
+    "heap",
+    "GC",
+    "container"
+  ]
+}

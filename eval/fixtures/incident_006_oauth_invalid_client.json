@@ -1,0 +1,12 @@
+{
+  "id": "incident_006",
+  "title": "OAuth invalid_client",
+  "text": "401 Unauthorized calling https://idp.company.com/oauth/token\nerror=\"invalid_client\"\nSpring Security OAuth2 client registration: client-id=order-svc",
+  "expected_category": "auth",
+  "expected_keywords": [
+    "401",
+    "invalid_client",
+    "client-id",
+    "secret"
+  ]
+}

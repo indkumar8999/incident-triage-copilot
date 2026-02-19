@@ -1,0 +1,11 @@
+{
+  "id": "incident_005",
+  "title": "Metaspace OOM after deploy",
+  "text": "java.lang.OutOfMemoryError: Metaspace\nINFO Deployed new version 2.9.1\nClassLoader leak suspected",
+  "expected_category": "memory",
+  "expected_keywords": [
+    "Metaspace",
+    "ClassLoader",
+    "deploy"
+  ]
+}

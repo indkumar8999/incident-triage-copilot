@@ -1,0 +1,12 @@
+{
+  "id": "incident_001",
+  "title": "Kafka consumer lag spike",
+  "text": "WARN ConsumerCoordinator - [Consumer clientId=order-svc, groupId=order-group] Offset commit failed\nINFO KafkaMetrics records-lag-max=120000\nERROR Processing took 420000 ms, max.poll.interval.ms may be exceeded",
+  "expected_category": "kafka",
+  "expected_keywords": [
+    "lag",
+    "max.poll.interval",
+    "rebalance",
+    "consumer group"
+  ]
+}

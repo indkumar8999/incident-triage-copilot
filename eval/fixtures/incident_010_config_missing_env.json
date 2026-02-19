@@ -1,0 +1,12 @@
+{
+  "id": "incident_010",
+  "title": "Missing env var",
+  "text": "IllegalArgumentException: Could not resolve placeholder 'PAYMENT_API_KEY' in value \"${PAYMENT_API_KEY}\"\nConfig loaded from application.yaml\nRecent change: feature flag paymentV2 enabled",
+  "expected_category": "config",
+  "expected_keywords": [
+    "placeholder",
+    "env",
+    "application.yaml",
+    "feature flag"
+  ]
+}

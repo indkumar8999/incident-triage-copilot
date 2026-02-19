@@ -1,0 +1,12 @@
+{
+  "id": "incident_007",
+  "title": "JWT expired",
+  "text": "403 Forbidden\nJWT expired at 2026-02-19T14:02:01Z, now 2026-02-19T14:20:30Z\nissuer mismatch? expected=https://idp.company.com/",
+  "expected_category": "auth",
+  "expected_keywords": [
+    "JWT",
+    "expired",
+    "issuer",
+    "403"
+  ]
+}

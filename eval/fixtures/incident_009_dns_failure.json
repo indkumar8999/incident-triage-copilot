@@ -1,0 +1,12 @@
+{
+  "id": "incident_009",
+  "title": "DNS resolution failure",
+  "text": "java.net.UnknownHostException: orders-api.internal\nERROR Failed to resolve host orders-api.internal\nRetries exhausted after 3 attempts",
+  "expected_category": "network",
+  "expected_keywords": [
+    "UnknownHostException",
+    "DNS",
+    "resolve",
+    "retries"
+  ]
+}

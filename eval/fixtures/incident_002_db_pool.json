@@ -1,0 +1,12 @@
+{
+  "id": "incident_002",
+  "title": "Hikari pool exhaustion",
+  "text": "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30000ms.\nHikariPool-1 stats: Active=50, Idle=0, Waiting=120",
+  "expected_category": "database",
+  "expected_keywords": [
+    "hikari",
+    "pool",
+    "timeout",
+    "connections"
+  ]
+}
